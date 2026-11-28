@@ -33,7 +33,7 @@ Avec **Mohammed El Jaidi**, **Walid Isaoui** et **Abdillah Kaidi**, nous avons r
 <tr>
 <td width="100%">
 
-### [GestMat — Gestion du matériel OFPPT](https://github.com/TON-USERNAME/gestmat-ofppt)
+### [GestMat — Gestion du matériel OFPPT](https://github.com/eljaidimohamede/gestmat-ofppt)
 
 Inventaire du mobilier et du parc informatique, suivi des réparations, enregistrement des stagiaires sur chaque poste et documents A4 prêts à imprimer.
 
@@ -67,9 +67,9 @@ Inventaire du mobilier et du parc informatique, suivi des réparations, enregist
 
 ## ◆ Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-TON--USERNAME-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/TON-USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%C3%A0%20compl%C3%A9ter-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/VOTRE-PROFIL)
-[![Email](https://img.shields.io/badge/E--mail-%C3%A0%20compl%C3%A9ter-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:votre.email@exemple.com)
+[![GitHub](https://img.shields.io/badge/GitHub-TON--USERNAME-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/eljaidimohamede)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%C3%A0%20compl%C3%A9ter-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eljaidimohamede)
+[![Email](https://img.shields.io/badge/E--mail-%C3%A0%20compl%C3%A9ter-000000?style=flat-square&logo=gmail&logoColor=white)](eljaidimohammede@ofppt.com)
 
 <div align="center">
 

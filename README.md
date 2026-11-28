@@ -1,5 +1,3 @@
-<!-- Remplacez TON-USERNAME par votre identifiant GitHub puis enregistrez ce fichier
-     comme README.md dans un dépôt PUBLIC portant exactement le même nom que votre identifiant. -->
 
 <div align="center">
 
